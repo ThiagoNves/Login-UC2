@@ -1,0 +1,46 @@
+.cabecalho{
+    background-color: #e6e6e6;
+    color: rgb(0, 0, 0);
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    opacity: 40%;
+}
+.cabecalho-container{
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   width: 90%;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+.menu-principal ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;  
+      text-align: left;
+}
+.menu-principal a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 5px;
+    transition: background-color 0.3 ease;
+    padding: 10px 5px;
+    
+  
+}
+.menu-principal a:hover{
+    background-color: rgba(179, 179, 179, 0.651);
+}
+body{
+     background-image: url(https://th.bing.com/th/id/OIP.o2nj6P9ZSjNqIkc84MtifAHaFa?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+   background-attachment: fixed;
+   opacity: 200%;
+}
+   

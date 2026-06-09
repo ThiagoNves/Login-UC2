@@ -1,0 +1,205 @@
+*{
+font-family: 'Oswald',sans-serif;
+box-sizing: border-box;
+ 
+}
+body{
+   
+    height: 100vh;
+    margin: 0px;
+    display: grid;
+    grid-template-rows: 120px 1fr 60px;
+    grid-template-columns:1fr;
+    grid-template-areas:
+    "cabecalho"
+    "principal"
+    "rodape";
+   
+}
+.cabecalho{
+grid-area: cabecalho;
+background-color:blue;
+color: white;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding-bottom: 10px;
+z-index: 1;
+ 
+}
+.cabecalho > H1{
+    margin: 0px;
+    font-weight: 300;/*Espessura da fonte*/
+    font-size: 2.8rem;/*tamanho da fonte*/
+ 
+}
+.cabecalho > H2{
+    margin: 0px;
+    font-weight: 200;
+    font-size: 1.6rem;
+ 
+}
+.principal{
+    grid-area: principal;
+    height:calc(100gfr-180px);/* está retirando o tamanho do
+    header e do footer*/
+    background-color: #f0f0f0;
+    padding: 20px; /* Para nao ficar grudado na borda*/
+ 
+}
+.cont{
+ 
+    position: relative;/*Posição relativa*/
+    height: 100%;/*Altura 100%*/
+    overflow-y: scroll;/*Se o conteúdo for maior que a área
+    vai colocar um scroll apenas nessa area*/
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.2);
+   
+}
+.rodape{
+    grid-area: rodape;
+    background-color: #fff;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    font-size: 1.2rem;
+    padding-bottom: 20px;
+    color:#444;
+}
+.rodape h2{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    display: flex;
+}
+ 
+.modulos{
+display: flex;/*Todos os elementos fiquem na mesma linha*/
+flex-wrap: wrap;/*Quebrar  a  linha*/
+justify-content: space-around;/*espaço em cada um dos elementos*/
+ 
+}
+.modulo{
+    flex-basis:32%;/*largura do elemento*/
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+.modulo >h3{
+    margin: 0px;
+    color:#000000;
+    font-weight: 300;
+    font-size: 1.5rem;
+    padding:10px 20px;
+  
+ 
+}
+.modulo > ul{
+    margin:0px;
+    padding: 10px;
+    list-style: none;
+}
+.modulo > ul > li{
+    padding: 7px;
+    font-size: 1.2rem;
+    cursor:pointer;
+   
+}
+.modulo > ul > li > a{
+    display: flex;
+    text-decoration: nome;
+    color:#222;
+}
+.modulo > ul > li:hover{
+    background-color: #EEE;
+}
+.modulo-verde{
+    border:2px solid #4caf50;
+    background-color: #4caf50;
+    border-radius: 5px;
+}
+.verde>h3{
+    background-color: #4caf50;
+}
+ 
+ 
+.modulo-vermelho{
+    border:2px solid #f44336;
+     background-color: #f44336;
+    border-radius: 5px;
+}
+.vermelho>h3{
+    background-color: #f44336;
+}
+.modulo-azul{
+    border:2px solid #2196f3;
+      border-radius: 5px;
+      background-color: #2196f3;
+}
+.azul>h3{
+    background-color: #2196f3;
+}
+ 
+ 
+.modulo-roxo{
+    border:2px solid #9c2780;
+    border-radius: 5px;
+    background-color: #9c2780 ;
+}
+.roxo>h3{
+    background-color: #9c2780;
+}
+ 
+ 
+.modulo-laranja{
+    border:2px solid #ff9800;
+    border-radius: 5px;
+    background-color: #ff9800;
+
+}
+.laranja>h3{
+    background-color: #ff9800;
+}
+ 
+ 
+.modulo-verde-escuro{
+    border:2px solid #1b5e20;
+    border-radius: 5px;
+     background-color: #1b5e20;
+}
+.modulo-verde-escuro>h3{
+    background-color: #1b5e20;
+}
+ 
+ 
+ 
+.modulo-vermelho-escuro{
+    border:2px solid #871c1c;
+    border-radius: 5px;
+     background-color: #871c1c;
+}
+.modulo-vermelho-escuro>h3{
+    background-color: #871c1c;
+}
+ 
+ 
+.modulo-azul-escuro{
+    border:2px solid #0d47A1;
+    border-radius: 5px;
+     background-color: #0d47A1;
+}
+.modulo-azul-escuro>h3{
+    background-color: #0d47A1;
+}
+ 
+ 
+.modulo-roxo-escuro{
+    border:2px solid #4a148c;
+    border-radius: 5px;
+     background-color: #4a148c;
+
+}
+.modulo-roxo-escuro>h3{
+    background-color: #4a148c;
+}
